@@ -1,0 +1,17 @@
+{
+  "name": "websocket-system",
+  "version": "1.0.0",
+  "description": "A hands-on project exploring WebSocket protocol, real-time communication, and bidirectional client-server messaging.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "server": "node --watch server.js",
+    "client": "node --watch client.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ws": "^8.19.0"
+  }
+}
